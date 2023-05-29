@@ -1,5 +1,10 @@
 ## release notes
 
+### [0.12.0.1116](https://s01.oss.sonatype.org/content/repositories/releases/com/ringcentral/video/ringcentral-video-sdk/0.12.0.1116/)
+- Support virtual background
+- Livetranscriptions interface parameters modification: getLivetranscriptionHistory & getLiveTranscriptionSettings
+- Bug fixed
+
 ### [0.11.0.1039](https://s01.oss.sonatype.org/content/repositories/releases/com/ringcentral/video/ringcentral-video-sdk/0.11.0.1039/)
 - Optimize the size of mobile SDKs
 - Bug fixed
