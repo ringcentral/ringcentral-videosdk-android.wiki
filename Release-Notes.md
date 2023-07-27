@@ -1,5 +1,8 @@
 ## release notes
 
+### [0.14.1.1205](https://s01.oss.sonatype.org/content/repositories/releases/com/ringcentral/video/ringcentral-video-sdk/0.14.1.1205/)
+- fix segment report issue
+
 ### [0.14.0.1191](https://s01.oss.sonatype.org/content/repositories/releases/com/ringcentral/video/ringcentral-video-sdk/0.14.0.1191/)
 - Add segment reporting in RCV process flow
 - Add isCallOutAllowed/onLocalDialStateChanged interface functions to make the function of callout more complete
