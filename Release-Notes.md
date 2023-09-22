@@ -1,4 +1,6 @@
 ## release notes
+### [0.14.3.1285](https://s01.oss.sonatype.org/content/repositories/releases/com/ringcentral/video/ringcentral-video-sdk/0.14.3.1285/)
+Bug fixed
 
 ### [0.14.2.1220](https://s01.oss.sonatype.org/content/repositories/releases/com/ringcentral/video/ringcentral-video-sdk/0.14.2.1220/)
 - Bug fixed
